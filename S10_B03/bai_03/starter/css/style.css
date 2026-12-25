@@ -58,9 +58,6 @@ h3 {
   font-weight: 700;
   justify-content: space-between;
   gap: 16px;
-}
-
-.shop-tools {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
